@@ -1,3 +1,4 @@
 **Welcome to the the Maze of Waze wiki!**
 
 This projects represents navigation between vertexes, creating graphs while using GUI etc.
+!https://github.com/spyroy/mtg2/blob/master/images/download.png!
