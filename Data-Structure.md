@@ -5,4 +5,4 @@
 ### add nodes - running in O(1) and creates new nodes for the graph.
 ### remove nodes - running in O(1) and remove node with the given key.
 ### connect nodes - creates an edge between two node with given weight.
-### search for a node or edge. 
+### and search for a node or edge. 
